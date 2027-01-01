@@ -1,0 +1,281 @@
+[
+  {
+    "repo": "tranchNOSE",
+    "ref": "3a940d70360339dbe2dde0b3a684dd667829618f",
+    "path": "experiments/001a/dynamics.py",
+    "group": "tranchNOSE-PR3",
+    "blob": "a9c8f186b40461e18787043865ce870826951bda",
+    "sha256": "42dedb09e9210f21e996c1a6d24f2fc1659d8818f4dfc19d72ba3acb703ffe1b",
+    "file": "sources/tranchNOSE-PR3/experiments/001a/dynamics.py"
+  },
+  {
+    "repo": "tranchNOSE",
+    "ref": "3a940d70360339dbe2dde0b3a684dd667829618f",
+    "path": "experiments/001a/harness.py",
+    "group": "tranchNOSE-PR3",
+    "blob": "ac608c06df2fae523aefe5ecc9ae3e4bec6ca158",
+    "sha256": "de05dc4b69615cc6583e19cd2b19e6263a7c4af8513f2a6c7db4f94773e59ee6",
+    "file": "sources/tranchNOSE-PR3/experiments/001a/harness.py"
+  },
+  {
+    "repo": "tranchNOSE",
+    "ref": "3a940d70360339dbe2dde0b3a684dd667829618f",
+    "path": "experiments/001a/synthetic_manifest.json",
+    "group": "tranchNOSE-PR3",
+    "blob": "b2f2b64ac18ba102450dfbfd037b0ff1bf4404cb",
+    "sha256": "6125895b7685323318ae449d9f8ff8a23b71eca40e6ee151707f34d68fbdca4e",
+    "file": "sources/tranchNOSE-PR3/experiments/001a/synthetic_manifest.json"
+  },
+  {
+    "repo": "tranchNOSE",
+    "ref": "3a940d70360339dbe2dde0b3a684dd667829618f",
+    "path": "experiments/001a/test_harness.py",
+    "group": "tranchNOSE-PR3",
+    "blob": "83ff9ae1832296827182d04290373a5cd1b1abe8",
+    "sha256": "01416d135db7a56122879c9be695d4dcc3a1b8cce6f03583412133b97ddd55f6",
+    "file": "sources/tranchNOSE-PR3/experiments/001a/test_harness.py"
+  },
+  {
+    "repo": "tranchNOSE",
+    "ref": "670ca60012929b51e66b8bac7d0c9b85a4f95d7b",
+    "path": "FIELD_LAB_001.md",
+    "group": "tranchNOSE-PR10",
+    "blob": "07d2a5a07658203f20e0467c60cb110d04cfe3b5",
+    "sha256": "7cc256e6130c2a2bfe3accd1a1d15f231a5a23843b9f757f080bd9ca35dbb5d7",
+    "file": "sources/tranchNOSE-PR10/FIELD_LAB_001.md"
+  },
+  {
+    "repo": "tranchNOSE",
+    "ref": "670ca60012929b51e66b8bac7d0c9b85a4f95d7b",
+    "path": "experiments/field_lab/field_lab.py",
+    "group": "tranchNOSE-PR10",
+    "blob": "db8f315c5eacf8a0f5ae46dfe2c878576a572588",
+    "sha256": "4cf7784c4031a0394399682b0c36caf3d9b0139904472ee4023afdb602974c29",
+    "file": "sources/tranchNOSE-PR10/experiments/field_lab/field_lab.py"
+  },
+  {
+    "repo": "tranchNOSE",
+    "ref": "670ca60012929b51e66b8bac7d0c9b85a4f95d7b",
+    "path": "experiments/field_lab/test_field_lab.py",
+    "group": "tranchNOSE-PR10",
+    "blob": "c8980fb3a623e00843ba3c714099869c4fb609e4",
+    "sha256": "99761ebee98760c6c2f1e380e7dff5bedbdc01ee3d44c0036cd5e27675b0e46c",
+    "file": "sources/tranchNOSE-PR10/experiments/field_lab/test_field_lab.py"
+  },
+  {
+    "repo": "tranchNOSE",
+    "ref": "670ca60012929b51e66b8bac7d0c9b85a4f95d7b",
+    "path": "integrations/ghot/adapter-manifest.json",
+    "group": "tranchNOSE-PR10",
+    "blob": "108e1b67edf078b962c9a2188da500e96df65375",
+    "sha256": "4082830b097a43648e87e62e87f9ead2140b828728df6a489221cc4f35812972",
+    "file": "sources/tranchNOSE-PR10/integrations/ghot/adapter-manifest.json"
+  },
+  {
+    "repo": "tranchNOSE",
+    "ref": "670ca60012929b51e66b8bac7d0c9b85a4f95d7b",
+    "path": "integrations/ghot/field_lab_adapter.py",
+    "group": "tranchNOSE-PR10",
+    "blob": "b3def24c18bca8b03d541161c9b0bd2692194a9c",
+    "sha256": "df289aafeb4c6d192d429b0998688003575252dfc1c33d0257c464998e27738b",
+    "file": "sources/tranchNOSE-PR10/integrations/ghot/field_lab_adapter.py"
+  },
+  {
+    "repo": "tranchNOSE",
+    "ref": "e45d0644ab1903df700535edb4c0f2d60bfb4354",
+    "path": "experiments/machine_weather_001.py",
+    "group": "tranchNOSE-PR4",
+    "blob": "4659e790117d931f354af07b58d04b84cd247f36",
+    "sha256": "b31de8ba44f8d982eb5a788ffb79fc64a5866ecb4db4572a77490a90cab2a8e0",
+    "file": "sources/tranchNOSE-PR4/experiments/machine_weather_001.py"
+  },
+  {
+    "repo": "tranchNOSE",
+    "ref": "e45d0644ab1903df700535edb4c0f2d60bfb4354",
+    "path": "experiments/test_machine_weather_001.py",
+    "group": "tranchNOSE-PR4",
+    "blob": "3a5063598c94a2ddae3621bf54a962d86542cef2",
+    "sha256": "5212e4e4b87e48d8a82cfe9dbe746ec02a36872a2092e60bf8baafb27a0c3088",
+    "file": "sources/tranchNOSE-PR4/experiments/test_machine_weather_001.py"
+  },
+  {
+    "repo": "static-os",
+    "ref": "d52e8be0557512f150bba914eb2c0c0d651da6b0",
+    "path": "docs/FIELD-CELL-001-POCKET-CARD.md",
+    "group": "static-os-PR88",
+    "blob": "6c7477273748c093d6d517b0b6cbea05823b8ef2",
+    "sha256": "e801f5adbd8e655b2c78fbed8793a72a44825cf48b9a1705d9a26418c201206b",
+    "file": "sources/static-os-PR88/docs/FIELD-CELL-001-POCKET-CARD.md"
+  },
+  {
+    "repo": "static-os",
+    "ref": "d52e8be0557512f150bba914eb2c0c0d651da6b0",
+    "path": "docs/FIELD-CELL-001.md",
+    "group": "static-os-PR88",
+    "blob": "edd87d6878da9680b7927c609a191c3a3b20d6a9",
+    "sha256": "e4296af34b1971397e1085895d82906163c4dad68e7fb27fcfb54b0828aab6fe",
+    "file": "sources/static-os-PR88/docs/FIELD-CELL-001.md"
+  },
+  {
+    "repo": "static-os",
+    "ref": "d52e8be0557512f150bba914eb2c0c0d651da6b0",
+    "path": "docs/SCRAP-BODY-PASSPORT.md",
+    "group": "static-os-PR88",
+    "blob": "4cc9d0507ee83c64357dd9b3d89de782c76e3565",
+    "sha256": "fa22be8bb0cecf1f75a85718a70cbc6aa2bb1ed5daa2ae0b787f3414b113313c",
+    "file": "sources/static-os-PR88/docs/SCRAP-BODY-PASSPORT.md"
+  },
+  {
+    "repo": "static-os",
+    "ref": "d52e8be0557512f150bba914eb2c0c0d651da6b0",
+    "path": "docs/SCRAP-ORCHESTRA-001.md",
+    "group": "static-os-PR88",
+    "blob": "f8363c3b459d262656c0b7650d63e52fd9b2bfc1",
+    "sha256": "ab26e5ae1b3f8515b722de65fc474e423d151629495ed379ffc1d39186bfc06c",
+    "file": "sources/static-os-PR88/docs/SCRAP-ORCHESTRA-001.md"
+  },
+  {
+    "repo": "static-os",
+    "ref": "d52e8be0557512f150bba914eb2c0c0d651da6b0",
+    "path": "fixtures/field-cell-001/synthetic-rc.csv",
+    "group": "static-os-PR88",
+    "blob": "b951cd6974903cb413635378e6ce39e8bdfe1b8c",
+    "sha256": "34d35710ee72fb770f711d7fbb01c9f001e60ca5132692fb35d4c673f715faa4",
+    "file": "sources/static-os-PR88/fixtures/field-cell-001/synthetic-rc.csv"
+  },
+  {
+    "repo": "static-os",
+    "ref": "d52e8be0557512f150bba914eb2c0c0d651da6b0",
+    "path": "scripts/field-cell-analyze.py",
+    "group": "static-os-PR88",
+    "blob": "0a8ad1046e1a10dcc651438488f6100940c1ca2e",
+    "sha256": "328fceab68a91de71e1d2e0aca0810467ab76875d6ddcf5c45a476e827bdb688",
+    "file": "sources/static-os-PR88/scripts/field-cell-analyze.py"
+  },
+  {
+    "repo": "static-os",
+    "ref": "d52e8be0557512f150bba914eb2c0c0d651da6b0",
+    "path": "tests/test_field_cell_001.py",
+    "group": "static-os-PR88",
+    "blob": "6ebdec449c688378a363033c17001a5afea6ac08",
+    "sha256": "42ef753aa3f6a69d7f9a5b8aec974bd3c199e4c99901fe5af3d0237a2fa5518f",
+    "file": "sources/static-os-PR88/tests/test_field_cell_001.py"
+  },
+  {
+    "repo": "reLATTE",
+    "ref": "540da48104a8a76a87f2acefd60df00ffa76237c",
+    "path": "experiments/SKYMIRROR-002/README.md",
+    "group": "reLATTE-PR95",
+    "blob": "0ac598acf57e141dac655960f16483a82eeee1e3",
+    "sha256": "de304aa5d63adaf7d890fc5d0ab9c34e93d00982cf951e0e69fc38506ce25e77",
+    "file": "sources/reLATTE-PR95/experiments/SKYMIRROR-002/README.md"
+  },
+  {
+    "repo": "reLATTE",
+    "ref": "540da48104a8a76a87f2acefd60df00ffa76237c",
+    "path": "experiments/SKYMIRROR-002/app.mjs",
+    "group": "reLATTE-PR95",
+    "blob": "3028478046f5e1708236a9034f6b72ffd91d4ff5",
+    "sha256": "1c87379b3dca3de78935afb8c9973170ceadc85cfb2de2ac15d671ef4566eeb4",
+    "file": "sources/reLATTE-PR95/experiments/SKYMIRROR-002/app.mjs"
+  },
+  {
+    "repo": "reLATTE",
+    "ref": "540da48104a8a76a87f2acefd60df00ffa76237c",
+    "path": "experiments/SKYMIRROR-002/index.html",
+    "group": "reLATTE-PR95",
+    "blob": "f284522e3895a054887d640c9d7a226db8f4060b",
+    "sha256": "f0dd9365b0060608f7493c59e95937ce7db7d914b47477269a75556eb1b5b36f",
+    "file": "sources/reLATTE-PR95/experiments/SKYMIRROR-002/index.html"
+  },
+  {
+    "repo": "reLATTE",
+    "ref": "540da48104a8a76a87f2acefd60df00ffa76237c",
+    "path": "experiments/SKYMIRROR-002/protocol.mjs",
+    "group": "reLATTE-PR95",
+    "blob": "cd3be6d7714564001351826f83d746c9b5c878f4",
+    "sha256": "6ef9b677c09dc144acc55e31d323786d2ad3793c67537e566f909125ece62eb8",
+    "file": "sources/reLATTE-PR95/experiments/SKYMIRROR-002/protocol.mjs"
+  },
+  {
+    "repo": "reLATTE",
+    "ref": "540da48104a8a76a87f2acefd60df00ffa76237c",
+    "path": "experiments/SKYMIRROR-002/protocol.test.mjs",
+    "group": "reLATTE-PR95",
+    "blob": "630776197b439c3cd7ca3226a7253bfb423867b7",
+    "sha256": "8c5add50977b354c3ff915d04293fcb126cf08bafc8ec439d69445a7948d0ec7",
+    "file": "sources/reLATTE-PR95/experiments/SKYMIRROR-002/protocol.test.mjs"
+  },
+  {
+    "repo": "reLATTE",
+    "ref": "540da48104a8a76a87f2acefd60df00ffa76237c",
+    "path": "experiments/SKYMIRROR-002/style.css",
+    "group": "reLATTE-PR95",
+    "blob": "d0ba9d22ecebb84b500b62b44c3e41c51d8bf3a3",
+    "sha256": "93bc3777d969aa69371c21a2c02dc6de14ebc94da727910482c0ab3ad1c5c883",
+    "file": "sources/reLATTE-PR95/experiments/SKYMIRROR-002/style.css"
+  },
+  {
+    "repo": "tranchNOSE",
+    "ref": "3a940d70360339dbe2dde0b3a684dd667829618f",
+    "path": "experiments/001a/RECEIPT_CONTRACT.md",
+    "group": "tranchNOSE-PR3",
+    "blob": "7258cbec864ade9bdabde3fd136be7393b9b4e80",
+    "sha256": "ad77f73a47a28f61e788807979ec8a7085ef3e488829b15f4453571bb3165b4b",
+    "file": "sources/tranchNOSE-PR3/experiments/001a/RECEIPT_CONTRACT.md"
+  },
+  {
+    "repo": "tranchNOSE",
+    "ref": "3a940d70360339dbe2dde0b3a684dd667829618f",
+    "path": "experiments/001a/receipt.schema.json",
+    "group": "tranchNOSE-PR3",
+    "blob": "c85a221cbf1b4a78b651836450b7f02b8c6aaa59",
+    "sha256": "40edefa4a20fec84373c1d025b30d6144806e7df5c567163edacf297791e7e8d",
+    "file": "sources/tranchNOSE-PR3/experiments/001a/receipt.schema.json"
+  },
+  {
+    "repo": "tranchNOSE",
+    "ref": "3a940d70360339dbe2dde0b3a684dd667829618f",
+    "path": "requirements-dev.txt",
+    "group": "tranchNOSE-PR3",
+    "blob": "2b0bfab9b11a9cbf70baa9b5c1af2361de6286c7",
+    "sha256": "55a765fc6533e065d5b0fb3de41bc7038dc1190f03c86f0398e7888d2f5fb638",
+    "file": "sources/tranchNOSE-PR3/requirements-dev.txt"
+  },
+  {
+    "repo": "tranchNOSE",
+    "ref": "670ca60012929b51e66b8bac7d0c9b85a4f95d7b",
+    "path": "experiments/robotics/r001_body_state.py",
+    "group": "tranchNOSE-PR10",
+    "blob": "ed0072e1a948f465f96879cbaf81fbbf45eb90ba",
+    "sha256": "2432d8891ce256089493309b75a7a825ef48aaf2823af15036827ca97aeb7295",
+    "file": "sources/tranchNOSE-PR10/experiments/robotics/r001_body_state.py"
+  },
+  {
+    "repo": "fogGlass",
+    "ref": "973d0c8186bf8fa0f5ad65647808455e879baa1c",
+    "path": "fog-glasses.html",
+    "group": "fogGlass-main",
+    "blob": "feaf5e01f8403a9c5996d3b26603a695aa29179e",
+    "sha256": "bf7b9d7677688cb682a0372e1611e0f1c8592694f1e4b7ee72173e50add97673",
+    "file": "sources/fogGlass-main/fog-glasses.html"
+  },
+  {
+    "repo": "fogGlass",
+    "ref": "973d0c8186bf8fa0f5ad65647808455e879baa1c",
+    "path": "FOG-GLASSES-001.md",
+    "group": "fogGlass-main",
+    "blob": "9724af8f077b8dfc33f9c659573caeba6d3f67df",
+    "sha256": "6755bf61c9848010b95b3992cc8b448335425278cb2db511f75044287b4ff61a",
+    "file": "sources/fogGlass-main/FOG-GLASSES-001.md"
+  },
+  {
+    "repo": "fogGlass",
+    "ref": "973d0c8186bf8fa0f5ad65647808455e879baa1c",
+    "path": "TEACHME.json",
+    "group": "fogGlass-main",
+    "blob": "161e988c47dec0831d204ab769444cf8ff004ec7",
+    "sha256": "9f5edb2c264d5cd4acf77d7f3e33898417514cb61634990a0927ee31997213af",
+    "file": "sources/fogGlass-main/TEACHME.json"
+  }
+]

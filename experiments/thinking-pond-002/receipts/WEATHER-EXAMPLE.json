@@ -1,0 +1,13 @@
+{
+  "schema": "tranchNOSE.machine-weather-delta/0.1",
+  "first_ref": "a486071826223c813603bd460386213867d5de7de63ce91673c74983cafca5e2",
+  "second_ref": "c5872106b5028e75834d4b352d2489892be0b65ffd298be1fb4aeb39fda1e5c5",
+  "deltas": {
+    "ambient_celsius": {
+      "status": "computed",
+      "delta": 1.0,
+      "unit": "C"
+    }
+  },
+  "non_claim": "numeric delta is not a diagnosis or permission to change equipment"
+}

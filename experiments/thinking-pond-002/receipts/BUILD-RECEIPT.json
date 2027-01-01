@@ -1,0 +1,22 @@
+{
+  "status": "BUILD_VERIFIED_HANDSET_HOLD",
+  "html_sha256": "e41f0ac4be775a111bb0749f30df51e2fa34664c22ccc83710bf2f19704c357f",
+  "apk_sha256": "7dc486b49e958ac1c6ec1dce86ca802d4ca8abbb56bd3630b53bc3aacea20025",
+  "signer_sha256": "b3cef1adb26ceb306dc5af257414b1c93cd45f221276e34e4224a038434589c6",
+  "package": "org.staticcollective.thinkingpond",
+  "permissions": [
+    "android.permission.CAMERA"
+  ],
+  "tests": {
+    "core": 21,
+    "mock_dom": 16,
+    "native_original_suites": 38,
+    "native_dynamics_baselines": 12,
+    "native_dynamics_node_loss": 12,
+    "independent_numpy_audit": "PASS"
+  },
+  "field_status": "HOLD_NO_PHYSICAL_RECORDING",
+  "browser_engine": "HOLD_CHROMIUM_EXECUTABLE_MISSING",
+  "android_handset": "HOLD_NOT_INSTALLED_OR_LAUNCHED",
+  "native_jcs_harness": "HOLD_RFC8785_MISSING"
+}

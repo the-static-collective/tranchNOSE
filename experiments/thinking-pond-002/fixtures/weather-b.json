@@ -1,0 +1,1 @@
+{"window_id":"illustrative-end","source_ref":"SYNTHETIC-EXAMPLE-NOT-FIELD-DATA","start_utc":"2027-01-01T00:04:00Z","end_utc":"2027-01-01T00:04:10Z","measurements":{"ambient_celsius":{"value":21,"unit":"C","sensor_ref":"example-thermometer"}}}
