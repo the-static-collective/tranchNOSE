@@ -1,0 +1,44 @@
+{
+  "schema_version": "tranchNOSE.experiment-001a.receipt.v0.1",
+  "experiment": "001A",
+  "implementation": "field-dynamics-py-v0.1",
+  "randomness": {
+    "algorithm": "sha256-counter-v1",
+    "streams": [
+      {
+        "name": "interventions",
+        "seed": "001a-interventions-seed"
+      },
+      {
+        "name": "coordination",
+        "seed": "001a-coordination-seed"
+      }
+    ]
+  },
+  "condition": {
+    "label": "B",
+    "field_recurrence": true,
+    "electronic_reconstruction": false,
+    "permitted_coordination_classes": [
+      "clock_reference",
+      "health_telemetry"
+    ],
+    "coordination_ceiling_bits": 4096
+  },
+  "inputs": {
+    "target": "F_A",
+    "candidate_attractors": "sha256:884e270a447eb9afa10f14f1ef538e94b75609fc558a7080ee307ad28a544862",
+    "initial_field": "sha256:e0e19d77bc9af6f291d32fa6296810f8ba44e74d707146a77f7d38c6378a6327",
+    "initial_electronic_state": "sha256:1799265e017f9c6afd9a59f5215fdfef5e553c748505478bbc84c01179793c8a",
+    "field_topology": "sha256:ef86efc650668a2c32ce8069a09b2694051a8c6cf9a92164930153b28751e801",
+    "local_topology": "sha256:cae2c63f195362524a0f07b790fd28d062ca7bd0303750cebb5ef76221fa2432",
+    "nonlinearity": "sha256:f302b88f152caf0adb7b8ed055dc3fd0f03dff078eecde3e7fcdf70052640054",
+    "stimulus": "sha256:bab75ae47b143e5945e33bf54367d8891e1c60fcf11abd9ff867de5405afa930",
+    "termination": {
+      "max_steps": 16,
+      "recognition_threshold": 0.75
+    }
+  },
+  "intervention_count": 1,
+  "coordination_message_count": 4
+}

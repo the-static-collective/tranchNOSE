@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "boundary": "Independent NumPy audit of numerical synthetic fixtures, not physical evidence.",
+  "results": {
+    "water": {
+      "waterParityCorrect": 32,
+      "withinConditionCorrect": 32,
+      "orderMixedCorrect": 16,
+      "fourClassCorrect": 32,
+      "n": 32
+    },
+    "dry": {
+      "waterParityCorrect": 16,
+      "withinConditionCorrect": 16,
+      "orderMixedCorrect": 6,
+      "fourClassCorrect": 5,
+      "n": 32
+    },
+    "sham": {
+      "waterParityCorrect": 16,
+      "withinConditionCorrect": 21,
+      "orderMixedCorrect": 11,
+      "fourClassCorrect": 8,
+      "n": 32
+    },
+    "geometry": {
+      "waterParityCorrect": 32,
+      "withinConditionCorrect": null,
+      "orderMixedCorrect": 16,
+      "fourClassCorrect": 32,
+      "n": 32
+    }
+  }
+}

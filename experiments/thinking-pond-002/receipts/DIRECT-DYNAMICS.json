@@ -1,0 +1,122 @@
+{
+  "boundary": "Original deterministic field dynamics only; full source-pinned receipt harness is unrun due missing rfc8785 dependency; no physical field or hardware proof.",
+  "source": {
+    "repo": "tranchNOSE",
+    "ref": "3a940d70360339dbe2dde0b3a684dd667829618f",
+    "path": "experiments/001a/dynamics.py",
+    "group": "tranchNOSE-PR3",
+    "blob": "a9c8f186b40461e18787043865ce870826951bda",
+    "sha256": "42dedb09e9210f21e996c1a6d24f2fc1659d8818f4dfc19d72ba3acb703ffe1b",
+    "file": "sources/tranchNOSE-PR3/experiments/001a/dynamics.py"
+  },
+  "results": [
+    {
+      "condition": "A",
+      "target": "F_A",
+      "baseline_winner": null,
+      "baseline_overlap": 0.0,
+      "node_loss_winner": null,
+      "node_loss_overlap": 0.0,
+      "node_loss_converged": false
+    },
+    {
+      "condition": "A",
+      "target": "F_B",
+      "baseline_winner": null,
+      "baseline_overlap": 0.0,
+      "node_loss_winner": null,
+      "node_loss_overlap": 0.0,
+      "node_loss_converged": false
+    },
+    {
+      "condition": "A",
+      "target": "F_C",
+      "baseline_winner": null,
+      "baseline_overlap": 0.0,
+      "node_loss_winner": null,
+      "node_loss_overlap": 0.0,
+      "node_loss_converged": false
+    },
+    {
+      "condition": "A",
+      "target": "F_D",
+      "baseline_winner": null,
+      "baseline_overlap": 0.0,
+      "node_loss_winner": null,
+      "node_loss_overlap": 0.0,
+      "node_loss_converged": false
+    },
+    {
+      "condition": "B",
+      "target": "F_A",
+      "baseline_winner": "F_A",
+      "baseline_overlap": 1.0,
+      "node_loss_winner": "F_A",
+      "node_loss_overlap": 0.875,
+      "node_loss_converged": true
+    },
+    {
+      "condition": "B",
+      "target": "F_B",
+      "baseline_winner": "F_B",
+      "baseline_overlap": 1.0,
+      "node_loss_winner": "F_B",
+      "node_loss_overlap": 0.875,
+      "node_loss_converged": true
+    },
+    {
+      "condition": "B",
+      "target": "F_C",
+      "baseline_winner": "F_C",
+      "baseline_overlap": 1.0,
+      "node_loss_winner": "F_C",
+      "node_loss_overlap": 0.875,
+      "node_loss_converged": true
+    },
+    {
+      "condition": "B",
+      "target": "F_D",
+      "baseline_winner": "F_D",
+      "baseline_overlap": 1.0,
+      "node_loss_winner": "F_D",
+      "node_loss_overlap": 0.875,
+      "node_loss_converged": true
+    },
+    {
+      "condition": "C",
+      "target": "F_A",
+      "baseline_winner": "F_A",
+      "baseline_overlap": 1.0,
+      "node_loss_winner": "F_A",
+      "node_loss_overlap": 0.875,
+      "node_loss_converged": true
+    },
+    {
+      "condition": "C",
+      "target": "F_B",
+      "baseline_winner": "F_B",
+      "baseline_overlap": 1.0,
+      "node_loss_winner": "F_B",
+      "node_loss_overlap": 0.875,
+      "node_loss_converged": true
+    },
+    {
+      "condition": "C",
+      "target": "F_C",
+      "baseline_winner": "F_C",
+      "baseline_overlap": 1.0,
+      "node_loss_winner": "F_C",
+      "node_loss_overlap": 0.875,
+      "node_loss_converged": true
+    },
+    {
+      "condition": "C",
+      "target": "F_D",
+      "baseline_winner": "F_D",
+      "baseline_overlap": 1.0,
+      "node_loss_winner": "F_D",
+      "node_loss_overlap": 0.875,
+      "node_loss_converged": true
+    }
+  ]
+}

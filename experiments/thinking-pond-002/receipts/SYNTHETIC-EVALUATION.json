@@ -1,0 +1,438 @@
+{
+  "plan": "pond-002-frozen-v1",
+  "status": "SIMULATION_ONLY",
+  "origin": "synthetic-wave-v1",
+  "screeningGate": true,
+  "geometryTransport": true,
+  "limits": [
+    "No advantage over known-command XOR is possible on this task.",
+    "Camera/file provenance and actual perturbations require human and independent review.",
+    "Permutation assumes trial exchangeability within each session; descriptive only if there is drift.",
+    "No physical proof from synthetic data."
+  ],
+  "results": {
+    "water": {
+      "waterTrainedParity": {
+        "correct": 32,
+        "n": 32,
+        "accuracy": 1,
+        "perSession": {
+          "water-holdout-1": {
+            "correct": 16,
+            "n": 16
+          },
+          "water-holdout-2": {
+            "correct": 16,
+            "n": 16
+          }
+        }
+      },
+      "withinConditionParity": {
+        "correct": 32,
+        "n": 32,
+        "accuracy": 1,
+        "perSession": {
+          "water-holdout-1": {
+            "correct": 16,
+            "n": 16
+          },
+          "water-holdout-2": {
+            "correct": 16,
+            "n": 16
+          }
+        }
+      },
+      "parityPermutationP": 0.001,
+      "shiftedField": {
+        "correct": 18,
+        "n": 32,
+        "accuracy": 0.5625,
+        "perSession": {
+          "water-holdout-1": {
+            "correct": 8,
+            "n": 16
+          },
+          "water-holdout-2": {
+            "correct": 10,
+            "n": 16
+          }
+        }
+      },
+      "orderOnMixed": {
+        "correct": 16,
+        "n": 16,
+        "accuracy": 1,
+        "perSession": {
+          "water-holdout-1": {
+            "correct": 8,
+            "n": 8
+          },
+          "water-holdout-2": {
+            "correct": 8,
+            "n": 8
+          }
+        }
+      },
+      "fourClassCorrect": 32,
+      "commandLinearParity": {
+        "correct": 16,
+        "n": 32,
+        "accuracy": 0.5,
+        "perSession": {
+          "water-holdout-1": {
+            "correct": 8,
+            "n": 16
+          },
+          "water-holdout-2": {
+            "correct": 8,
+            "n": 16
+          }
+        }
+      },
+      "commandExactParity": {
+        "correct": 32,
+        "n": 32,
+        "accuracy": 1,
+        "perSession": {
+          "water-holdout-1": {
+            "correct": 16,
+            "n": 16
+          },
+          "water-holdout-2": {
+            "correct": 16,
+            "n": 16
+          }
+        }
+      },
+      "constantParity": {
+        "correct": 16,
+        "n": 32,
+        "accuracy": 0.5,
+        "perSession": {
+          "water-holdout-1": {
+            "correct": 8,
+            "n": 16
+          },
+          "water-holdout-2": {
+            "correct": 8,
+            "n": 16
+          }
+        }
+      }
+    },
+    "dry": {
+      "waterTrainedParity": {
+        "correct": 16,
+        "n": 32,
+        "accuracy": 0.5,
+        "perSession": {
+          "dry-holdout-1": {
+            "correct": 8,
+            "n": 16
+          },
+          "dry-holdout-2": {
+            "correct": 8,
+            "n": 16
+          }
+        }
+      },
+      "withinConditionParity": {
+        "correct": 16,
+        "n": 32,
+        "accuracy": 0.5,
+        "perSession": {
+          "dry-holdout-1": {
+            "correct": 9,
+            "n": 16
+          },
+          "dry-holdout-2": {
+            "correct": 7,
+            "n": 16
+          }
+        }
+      },
+      "parityPermutationP": 1,
+      "shiftedField": {
+        "correct": 16,
+        "n": 32,
+        "accuracy": 0.5,
+        "perSession": {
+          "dry-holdout-1": {
+            "correct": 8,
+            "n": 16
+          },
+          "dry-holdout-2": {
+            "correct": 8,
+            "n": 16
+          }
+        }
+      },
+      "orderOnMixed": {
+        "correct": 6,
+        "n": 16,
+        "accuracy": 0.375,
+        "perSession": {
+          "dry-holdout-1": {
+            "correct": 4,
+            "n": 8
+          },
+          "dry-holdout-2": {
+            "correct": 2,
+            "n": 8
+          }
+        }
+      },
+      "fourClassCorrect": 5,
+      "commandLinearParity": {
+        "correct": 16,
+        "n": 32,
+        "accuracy": 0.5,
+        "perSession": {
+          "dry-holdout-1": {
+            "correct": 8,
+            "n": 16
+          },
+          "dry-holdout-2": {
+            "correct": 8,
+            "n": 16
+          }
+        }
+      },
+      "commandExactParity": {
+        "correct": 32,
+        "n": 32,
+        "accuracy": 1,
+        "perSession": {
+          "dry-holdout-1": {
+            "correct": 16,
+            "n": 16
+          },
+          "dry-holdout-2": {
+            "correct": 16,
+            "n": 16
+          }
+        }
+      },
+      "constantParity": {
+        "correct": 16,
+        "n": 32,
+        "accuracy": 0.5,
+        "perSession": {
+          "dry-holdout-1": {
+            "correct": 8,
+            "n": 16
+          },
+          "dry-holdout-2": {
+            "correct": 8,
+            "n": 16
+          }
+        }
+      }
+    },
+    "sham": {
+      "waterTrainedParity": {
+        "correct": 16,
+        "n": 32,
+        "accuracy": 0.5,
+        "perSession": {
+          "sham-holdout-1": {
+            "correct": 8,
+            "n": 16
+          },
+          "sham-holdout-2": {
+            "correct": 8,
+            "n": 16
+          }
+        }
+      },
+      "withinConditionParity": {
+        "correct": 21,
+        "n": 32,
+        "accuracy": 0.65625,
+        "perSession": {
+          "sham-holdout-1": {
+            "correct": 12,
+            "n": 16
+          },
+          "sham-holdout-2": {
+            "correct": 9,
+            "n": 16
+          }
+        }
+      },
+      "parityPermutationP": 1,
+      "shiftedField": {
+        "correct": 16,
+        "n": 32,
+        "accuracy": 0.5,
+        "perSession": {
+          "sham-holdout-1": {
+            "correct": 8,
+            "n": 16
+          },
+          "sham-holdout-2": {
+            "correct": 8,
+            "n": 16
+          }
+        }
+      },
+      "orderOnMixed": {
+        "correct": 11,
+        "n": 16,
+        "accuracy": 0.6875,
+        "perSession": {
+          "sham-holdout-1": {
+            "correct": 6,
+            "n": 8
+          },
+          "sham-holdout-2": {
+            "correct": 5,
+            "n": 8
+          }
+        }
+      },
+      "fourClassCorrect": 8,
+      "commandLinearParity": {
+        "correct": 16,
+        "n": 32,
+        "accuracy": 0.5,
+        "perSession": {
+          "sham-holdout-1": {
+            "correct": 8,
+            "n": 16
+          },
+          "sham-holdout-2": {
+            "correct": 8,
+            "n": 16
+          }
+        }
+      },
+      "commandExactParity": {
+        "correct": 32,
+        "n": 32,
+        "accuracy": 1,
+        "perSession": {
+          "sham-holdout-1": {
+            "correct": 16,
+            "n": 16
+          },
+          "sham-holdout-2": {
+            "correct": 16,
+            "n": 16
+          }
+        }
+      },
+      "constantParity": {
+        "correct": 16,
+        "n": 32,
+        "accuracy": 0.5,
+        "perSession": {
+          "sham-holdout-1": {
+            "correct": 8,
+            "n": 16
+          },
+          "sham-holdout-2": {
+            "correct": 8,
+            "n": 16
+          }
+        }
+      }
+    },
+    "geometry": {
+      "waterTrainedParity": {
+        "correct": 32,
+        "n": 32,
+        "accuracy": 1,
+        "perSession": {
+          "geometry-holdout-1": {
+            "correct": 16,
+            "n": 16
+          },
+          "geometry-holdout-2": {
+            "correct": 16,
+            "n": 16
+          }
+        }
+      },
+      "withinConditionParity": null,
+      "parityPermutationP": 0.001,
+      "shiftedField": {
+        "correct": 18,
+        "n": 32,
+        "accuracy": 0.5625,
+        "perSession": {
+          "geometry-holdout-1": {
+            "correct": 10,
+            "n": 16
+          },
+          "geometry-holdout-2": {
+            "correct": 8,
+            "n": 16
+          }
+        }
+      },
+      "orderOnMixed": {
+        "correct": 16,
+        "n": 16,
+        "accuracy": 1,
+        "perSession": {
+          "geometry-holdout-1": {
+            "correct": 8,
+            "n": 8
+          },
+          "geometry-holdout-2": {
+            "correct": 8,
+            "n": 8
+          }
+        }
+      },
+      "fourClassCorrect": 32,
+      "commandLinearParity": {
+        "correct": 16,
+        "n": 32,
+        "accuracy": 0.5,
+        "perSession": {
+          "geometry-holdout-1": {
+            "correct": 8,
+            "n": 16
+          },
+          "geometry-holdout-2": {
+            "correct": 8,
+            "n": 16
+          }
+        }
+      },
+      "commandExactParity": {
+        "correct": 32,
+        "n": 32,
+        "accuracy": 1,
+        "perSession": {
+          "geometry-holdout-1": {
+            "correct": 16,
+            "n": 16
+          },
+          "geometry-holdout-2": {
+            "correct": 16,
+            "n": 16
+          }
+        }
+      },
+      "constantParity": {
+        "correct": 16,
+        "n": 32,
+        "accuracy": 0.5,
+        "perSession": {
+          "geometry-holdout-1": {
+            "correct": 8,
+            "n": 16
+          },
+          "geometry-holdout-2": {
+            "correct": 8,
+            "n": 16
+          }
+        }
+      }
+    }
+  },
+  "coreSha256": "86ca47986b3d772b17eb9bd9ba26834e829afff2dc2156c1019508718a99cdc1"
+}

@@ -1,0 +1,53 @@
+{
+  "schema": "static.teachme/v1",
+  "repository": "the-static-collective/fogGlass",
+  "purpose": "Standalone browser instrument for inspecting uncertainty without choosing a verdict.",
+  "useme": "README.md",
+  "capabilities": [
+    {
+      "id": "fog.inspect",
+      "summary": "Inspect addresses, candidate distinctions and investigative lamps",
+      "inputs": [
+        "fog-addresses",
+        "lamps"
+      ],
+      "outputs": [
+        "illumination-history"
+      ],
+      "effects": [
+        "local-session"
+      ],
+      "source": "fog-glasses.html",
+      "state": "implemented"
+    },
+    {
+      "id": "fog.export",
+      "summary": "Export current session and illumination history",
+      "inputs": [
+        "fog-session"
+      ],
+      "outputs": [
+        "json-receipt"
+      ],
+      "effects": [
+        "user-selected-download"
+      ],
+      "source": "fog-glasses.html",
+      "state": "implemented"
+    }
+  ],
+  "neighbors": [
+    {
+      "repository": "the-static-collective/CANNON",
+      "relation": "prospective source discovery"
+    },
+    {
+      "repository": "the-static-collective/free-graph",
+      "relation": "prospective provenance relation"
+    },
+    {
+      "repository": "the-static-collective/static-workbench",
+      "relation": "prospective contextual uncertainty lens"
+    }
+  ]
+}
